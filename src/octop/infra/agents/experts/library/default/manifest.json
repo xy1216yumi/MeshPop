@@ -1,0 +1,130 @@
+{
+  "id": "default",
+  "label": {
+    "zh": "通用专家",
+    "en": "General Expert"
+  },
+  "description": {
+    "zh": "从空白模板开始：只包含一份可编辑的 AGENTS.md，可按需添加技能和子智能体。",
+    "en": "Start from a blank template with a single editable AGENTS.md. Add skills and subagents as needed."
+  },
+  "welcome_message": {
+    "zh": "无论工作还是生活，说出你的想法",
+    "en": "Share what's on your mind — work or life"
+  },
+  "icon_name": "home",
+  "color": "#6c757d",
+  "prompt_files": [
+    "AGENTS.md"
+  ],
+  "task_examples": {
+    "zh": [
+      "每个工作日「09:00」列出今日待办并按优先级排序，任务创建后立即启用",
+      "每周日「20:00」复盘本周完成事项，并给出下周计划",
+      "每天「22:00」提醒我整理明天要处理的三件事，从今天开始持续生效"
+    ],
+    "en": [
+      "Every weekday at 09:00, list today's todos ranked by priority — enable immediately",
+      "Every Sunday at 20:00, recap what got done this week and outline next week's plan",
+      "Every day at 22:00, remind me to pick the three things to handle tomorrow — start today and keep running"
+    ]
+  },
+  "quick_prompts": [
+    {
+      "title": {
+        "zh": "文生 3D 模型",
+        "en": "Text-to-3D"
+      },
+      "description": {
+        "zh": "一句话描述，从零生成模型",
+        "en": "Describe it, get a model"
+      },
+      "prompt": {
+        "zh": "用文字描述我想要的 3D 模型：主体、风格、配色。\n\n我的描述：",
+        "en": "Describe the 3D model you want: subject, style, colors.\n\nMy description: "
+      },
+      "color": "#e8f4ff",
+      "icon_name": "sparkles"
+    },
+    {
+      "title": {
+        "zh": "图生 3D 模型",
+        "en": "Image-to-3D"
+      },
+      "description": {
+        "zh": "上传一张参考图重建模型",
+        "en": "Reconstruct from one reference photo"
+      },
+      "prompt": {
+        "zh": "我上传一张参考图，请据此重建 3D 模型。参考图随后发送。",
+        "en": "I'll send one reference photo; reconstruct the 3D model from it."
+      },
+      "color": "#dcfce7",
+      "icon_name": "image"
+    },
+    {
+      "title": {
+        "zh": "多视图重建",
+        "en": "Multi-view reconstruction"
+      },
+      "description": {
+        "zh": "多张不同角度照片联合建模",
+        "en": "Joint build from several angles"
+      },
+      "prompt": {
+        "zh": "我会上传同一物体的 2–4 张不同角度照片，请联合重建 3D 模型。",
+        "en": "I'll upload 2–4 photos of the same object from different angles; reconstruct one 3D model."
+      },
+      "color": "#fef3c7",
+      "icon_name": "globe"
+    },
+    {
+      "title": {
+        "zh": "局部重绘",
+        "en": "Edit material"
+      },
+      "description": {
+        "zh": "改颜色、材质或光泽",
+        "en": "Change color, material, finish"
+      },
+      "prompt": {
+        "zh": "基于已有模型做局部修改：说明要改的部位，以及目标颜色/材质/光泽。\n\n修改要求：",
+        "en": "Edit an existing model: the part to change, and the target color/material/finish.\n\nEdit request: "
+      },
+      "color": "#f3e8ff",
+      "icon_name": "palette"
+    },
+    {
+      "title": {
+        "zh": "语义分割",
+        "en": "Segment objects"
+      },
+      "description": {
+        "zh": "把图中多个物体分开",
+        "en": "Split multiple objects apart"
+      },
+      "prompt": {
+        "zh": "把这张图里的多个物体分别分割出来。图片随后发送。",
+        "en": "Segment the separate objects in this image. Image to follow."
+      },
+      "color": "#eef2ff",
+      "icon_name": "layers"
+    },
+    {
+      "title": {
+        "zh": "选风格预设",
+        "en": "Pick a style preset"
+      },
+      "description": {
+        "zh": "Q版可爱 / 写实 / 低多边形 / 3D 打印件",
+        "en": "Chibi / realistic / low-poly / print-ready"
+      },
+      "prompt": {
+        "zh": "按指定风格生成 3D 模型：Q版可爱、写实、低多边形、材质质感或 3D 打印件。\n\n风格与主体：",
+        "en": "Generate a 3D model in a chosen style: chibi, realistic, low-poly, textured, or print-ready.\n\nStyle and subject: "
+      },
+      "color": "#fdf4e7",
+      "icon_name": "rocket"
+    }
+  ]
+}

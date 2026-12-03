@@ -1,0 +1,229 @@
+.card {
+  border: 1px solid var(--fn-border-primary);
+  border-radius: var(--fn-radius-lg);
+  padding: 12px 14px;
+  background: var(--fn-bg-secondary);
+  box-shadow: var(--fn-shadow-xs);
+  box-sizing: border-box;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.title {
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--fn-text-primary);
+}
+
+.statusBadge,
+.checkBadge,
+.categoryChip,
+.actionTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border-radius: var(--fn-radius-full);
+  font-size: 12px;
+  line-height: 18px;
+  font-variant-numeric: tabular-nums;
+}
+
+.statusBadge {
+  font-weight: 500;
+  border: 1px solid var(--fn-border-secondary);
+}
+
+.categoryChip {
+  color: var(--fn-text-secondary);
+  background: var(--fn-bg-primary);
+  border: 1px solid var(--fn-border-secondary);
+}
+
+.tone_pass {
+  color: #16794c;
+  background: color-mix(in srgb, #16794c 12%, var(--fn-bg-primary));
+  border-color: color-mix(in srgb, #16794c 30%, var(--fn-border-secondary));
+}
+
+.tone_warn {
+  color: #b54708;
+  background: color-mix(in srgb, #f79009 14%, var(--fn-bg-primary));
+  border-color: color-mix(in srgb, #f79009 32%, var(--fn-border-secondary));
+}
+
+.tone_fail {
+  color: #b42318;
+  background: color-mix(in srgb, #f04438 12%, var(--fn-bg-primary));
+  border-color: color-mix(in srgb, #f04438 30%, var(--fn-border-secondary));
+}
+
+.tone_neutral {
+  color: var(--fn-text-tertiary);
+  background: var(--fn-bg-primary);
+  border-color: var(--fn-border-secondary);
+}
+
+.confidenceWrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.confidenceLabel {
+  font-size: 12px;
+  color: var(--fn-text-tertiary);
+}
+
+.confidenceBar {
+  width: 96px;
+  height: 6px;
+  border-radius: var(--fn-radius-full);
+  background: var(--fn-bg-hover);
+  overflow: hidden;
+}
+
+.confidenceFill {
+  height: 100%;
+  border-radius: var(--fn-radius-full);
+  background: var(--fn-color-brand);
+}
+
+.confidenceValue {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--fn-text-secondary);
+  font-variant-numeric: tabular-nums;
+  min-width: 38px;
+  text-align: right;
+}
+
+.checks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.checkBadge {
+  border: 1px solid var(--fn-border-secondary);
+  background: var(--fn-bg-primary);
+  color: var(--fn-text-secondary);
+}
+
+.checkDot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.tone_pass .checkDot {
+  color: #16794c;
+}
+
+.tone_warn .checkDot {
+  color: #b54708;
+}
+
+.tone_fail .checkDot {
+  color: #b42318;
+}
+
+.checkNotes {
+  margin: 0;
+  padding-left: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--fn-text-secondary);
+}
+
+.checkNoteDim {
+  color: var(--fn-text-tertiary);
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 4px;
+  border-top: 1px solid var(--fn-border-secondary);
+}
+
+.timelineLabel {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--fn-text-tertiary);
+}
+
+.attemptNode {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px 10px;
+  border: 1px solid var(--fn-border-secondary);
+  border-radius: var(--fn-radius-md);
+  background: var(--fn-bg-primary);
+}
+
+.attemptHead {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.attemptIndex {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--fn-text-tertiary);
+  font-variant-numeric: tabular-nums;
+}
+
+.attemptConfidence {
+  font-size: 12px;
+  color: var(--fn-text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.issueList {
+  margin: 0;
+  padding-left: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--fn-text-secondary);
+}
+
+.actionTag {
+  align-self: flex-start;
+  color: var(--fn-text-tertiary);
+  background: var(--fn-bg-secondary);
+  border: 1px dashed var(--fn-border-secondary);
+  font-size: 11px;
+}

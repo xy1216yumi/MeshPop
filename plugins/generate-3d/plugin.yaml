@@ -1,0 +1,6 @@
+id: generate-3d
+version: 1.1.0
+name: Generate 3D Model
+description: 上传一张2D图片或文字描述，经接地评估与自愈重试闭环生成3D模型。
+kind: tool
+entry: main.py
