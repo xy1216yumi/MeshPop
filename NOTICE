@@ -17,9 +17,12 @@ MeshPop 自有部分（下列新增或重写的文件）同样以 MIT License �
 上游保留部分未做算法改动，仅按需移除了与本项目无关的样例、营销文档与平台打包脚本。
 
 README 配图（`assets/`）说明：
-  - hero.jpg / pipeline.jpg / ui-preview.jpg 为 AI 生成的示意图，
-    用于说明产品形态与能力编排，不代表真实界面截图；
-    由本项目自行生成，可随本仓库一并按 MIT 分发。
+  - hero.jpg / pipeline.jpg 为 AI 生成的示意图，用于说明产品形态与
+    能力编排，不代表真实界面截图。
+  - ui-preview.jpg / demo-eval-pass.jpg / demo-eval-retry.jpg 为本地
+    运行 MeshPop 时的真实页面截图，由本项目自行截取。
+  - 以上图片均由本项目自行产出，可随本仓库一并按 MIT 分发；
+    截图不含密钥、服务器地址与第三方素材。
   - 仓库不包含任何第三方素材库图片或带水印的商业图。
 
 第三方模型与服务：
